@@ -10,12 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-theme="dark">
   <div class="noise" aria-hidden="true"></div>
 
   <header class="site-header">
     <a class="brand" href="#home">May Ali Moafa</a>
-    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode">Light</button>
     <button class="menu-btn" aria-label="Toggle navigation">Menu</button>
     <nav class="nav-links">
       <a href="#work">Work</a>
@@ -45,7 +45,7 @@
         <div class="orb"></div>
         <div class="phone-frame hero-phone float">
           <div class="phone-top"><span></span></div>
-          <img src="assets/sura/sura-analyzer.png" alt="Sura pollution detection mobile screen" />
+          <img src="assets/sura/sura-result.png" alt="Sura sky analysis result mobile screen" />
         </div>
       </div>
     </section>
@@ -81,13 +81,13 @@
 
       <article class="project-card hero-project sura-showcase reveal">
         <div class="project-info">
-          <p class="badge">Hero Project · 1st Place</p>
+          <p class="badge">1st Place</p>
           <h3>Sura — AI Astronomy & Light Pollution Platform</h3>
-          <p>Sura analyzes night-sky photos, classifies sky quality using a TensorFlow Lite model, and helps users discover better stargazing locations through light pollution maps and astronomy planning tools.</p>
+          <p>Sura is an AI-powered astronomy app and community designed for stargazing enthusiasts. It analyzes night-sky photos using a TensorFlow Lite model to evaluate sky quality, helps users find the best stargazing locations through light pollution maps, and offers weather, moon phase, and astronomy planning tools for a better observation experience.</p>
           <div class="tags"><span>Flutter</span><span>Firebase</span><span>TensorFlow Lite</span><span>Machine Learning</span><span>Maps</span></div>
         </div>
         <div class="sura-hero-phone">
-          <div class="phone-frame showcase-main"><div class="phone-top"><span></span></div><img src="assets/sura/sura-analyzer.png" alt="Sura pollution detection screen" /></div>
+          <div class="phone-frame showcase-main"><div class="phone-top"><span></span></div><img src="assets/sura/sura-result.png" alt="Sura sky analysis result screen" /></div>
         </div>
       </article>
 
@@ -108,6 +108,10 @@
           <div class="sura-shot">
             <p><span>04</span> Reserve</p>
             <div class="phone-frame gallery-phone"><div class="phone-top"><span></span></div><img src="assets/sura/sura-reserve-new.png" alt="Sura reserve screen" /></div>
+          </div>
+          <div class="sura-shot">
+            <p><span>05</span> Community</p>
+            <div class="phone-frame gallery-phone"><div class="phone-top"><span></span></div><img src="assets/sura/sura-community.jpeg" alt="Sura community feed screen" /></div>
           </div>
         </div>
       </article>

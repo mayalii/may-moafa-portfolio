@@ -1,9 +1,12 @@
 const themeToggle = document.querySelector('.theme-toggle');
 const savedTheme = localStorage.getItem('portfolio-theme');
-if (savedTheme === 'dark') document.body.setAttribute('data-theme', 'dark');
+if (savedTheme === 'light') document.body.removeAttribute('data-theme');
 const syncThemeLabel = () => {
   const isDark = document.body.getAttribute('data-theme') === 'dark';
-  if (themeToggle) themeToggle.textContent = isDark ? 'Light' : 'Dark';
+  if (themeToggle) {
+    themeToggle.textContent = isDark ? 'Light' : 'Dark';
+    themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+  }
 };
 syncThemeLabel();
 themeToggle?.addEventListener('click', () => {

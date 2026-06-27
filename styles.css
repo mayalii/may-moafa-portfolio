@@ -45,13 +45,18 @@ body[data-theme="dark"]:before{background:radial-gradient(circle at 50% 10%,rgba
 .showcase-main:hover{transform:translateY(-8px) rotate(0deg)}
 .phone-frame{transition:transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s ease}
 .sura-gallery-card{padding:26px;background:rgba(255,250,242,.72)}
-.sura-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:end}
+.sura-gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;align-items:end}
 .sura-shot{min-width:0}
 .sura-shot p{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:13px;font-weight:800;color:#211f1c}
 .sura-shot p span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;box-shadow:0 8px 20px rgba(124,92,255,.22)}
-.gallery-phone{width:100%;max-width:210px;margin:0 auto;aspect-ratio:9/19.5;border-width:7px;border-radius:36px;background:#111}
+.gallery-phone{width:100%;max-width:190px;margin:0 auto;aspect-ratio:9/19.5;border-width:7px;border-radius:36px;background:#111}
 .gallery-phone .phone-top{width:58px;height:17px;top:7px}
 .gallery-phone:hover{transform:translateY(-10px);box-shadow:0 28px 70px rgba(24,22,18,.18), inset 0 0 0 2px rgba(255,255,255,.08)}
+
+@media (max-width: 1180px){
+  .sura-gallery{grid-template-columns:repeat(3,1fr);gap:28px 18px}
+  .gallery-phone{max-width:205px}
+}
 @media (max-width: 980px){
   .sura-showcase{grid-template-columns:1fr;text-align:center;min-height:auto}
   .sura-showcase .project-info p{margin-left:auto;margin-right:auto}
